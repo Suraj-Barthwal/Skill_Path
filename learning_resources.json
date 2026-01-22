@@ -1,0 +1,1651 @@
+{
+  "Python": [
+    {
+      "title": "Python.org Official Beginner's Guide",
+      "url": "https://wiki.python.org/moin/BeginnersGuide",
+      "level": "Basic"
+    },
+    {
+      "title": "Coursera: Python for Everybody",
+      "url": "https://www.coursera.org/specializations/python",
+      "level": "Basic"
+    },
+    {
+      "title": "GeeksforGeeks - Intermediate Python",
+      "url": "https://www.geeksforgeeks.org/python/python3-intermediate-level-topics/",
+      "level": "Intermediate"
+    }
+  ],
+  "React": [
+    {
+      "title": "React.dev - Official Quick Start",
+      "url": "https://react.dev/learn",
+      "level": "Basic"
+    },
+    {
+      "title": "freeCodeCamp - React Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/react-for-beginners-handbook/",
+      "level": "Basic"
+    },
+    {
+      "title": "React Docs - Hooks Overview",
+      "url": "https://legacy.reactjs.org/docs/hooks-overview.html",
+      "level": "Intermediate"
+    }
+  ],
+  "SQL": [
+    {
+      "title": "Mode - SQL for Data Analysis",
+      "url": "https://mode.com/sql-tutorial/introduction-to-sql/",
+      "level": "Basic"
+    },
+    {
+      "title": "Coursera: Data Analysis Using SQL",
+      "url": "https://www.coursera.org/learn/data-analysis-sql",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Mode - Advanced SQL Tutorial",
+      "url": "https://mode.com/sql-tutorial/intro-to-advanced-sql/",
+      "level": "Advanced"
+    }
+  ],
+  "Machine Learning": [
+    {
+      "title": "Coursera: Supervised Machine Learning",
+      "url": "https://www.coursera.org/learn/supervised-machine-learning-regression-classification",
+      "level": "Basic"
+    },
+    {
+      "title": "Simplilearn - 25+ ML Concepts",
+      "url": "https://www.simplilearn.com/machine-learning-concepts-article",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Machine Learning - Additional Resource",
+      "url": "https://www.example.com/search?query=Machine+Learning",
+      "level": "Intermediate"
+    }
+  ],
+  "JavaScript": [
+    {
+      "title": "freeCodeCamp - Learn JavaScript",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+      "level": "Basic"
+    },
+    {
+      "title": "Eloquent JavaScript (Book)",
+      "url": "https://eloquentjavascript.net/",
+      "level": "Intermediate"
+    },
+    {
+      "title": "JavaScript - Additional Resource",
+      "url": "https://www.example.com/search?query=JavaScript",
+      "level": "Intermediate"
+    }
+  ],
+  "Docker": [
+    {
+      "title": "Official Docker Get-Started Guide",
+      "url": "https://docs.docker.com/get-started/",
+      "level": "Basic"
+    },
+    {
+      "title": "freeCodeCamp - Docker for Beginners",
+      "url": "https://www.freecodecamp.org/news/docker-for-beginners/",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Docker - Additional Resource",
+      "url": "https://www.example.com/search?query=Docker",
+      "level": "Intermediate"
+    }
+  ],
+  "Kubernetes": [
+    {
+      "title": "Kubernetes.io - Official Documentation",
+      "url": "https://kubernetes.io/docs/home/",
+      "level": "Basic"
+    },
+    {
+      "title": "Kubernetes Basics (Interactive Tutorial)",
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+      "level": "Intermediate"
+    },
+    {
+      "title": "CKA Certification Prep (Linux Foundation / CNCF)",
+      "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+      "level": "Advanced"
+    }
+  ],
+  "AWS": [
+    {
+      "title": "AWS Documentation - Getting Started",
+      "url": "https://docs.aws.amazon.com/getting-started/",
+      "level": "Basic"
+    },
+    {
+      "title": "AWS Cloud Practitioner Essentials (Coursera/AWS)",
+      "url": "https://www.aws.training/Details/Curriculum?id=20685",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Architecting on AWS \u2013 Advanced (AWS Training)",
+      "url": "https://www.aws.training/",
+      "level": "Advanced"
+    }
+  ],
+  "Azure": [
+    {
+      "title": "Azure - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Azure",
+      "level": "Basic"
+    },
+    {
+      "title": "Azure - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Azure",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Azure - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Azure",
+      "level": "Advanced"
+    }
+  ],
+  "Terraform": [
+    {
+      "title": "Terraform by HashiCorp - Getting Started",
+      "url": "https://developer.hashicorp.com/terraform/tutorials",
+      "level": "Basic"
+    },
+    {
+      "title": "Learn Terraform - HashiCorp Learn",
+      "url": "https://learn.hashicorp.com/terraform",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Terraform: Up & Running (Book)",
+      "url": "https://www.terraformupandrunning.com/",
+      "level": "Advanced"
+    }
+  ],
+  "Linux": [
+    {
+      "title": "The Linux Foundation - Introduction to Linux (edX)",
+      "url": "https://www.edx.org/course/introduction-to-linux",
+      "level": "Basic"
+    },
+    {
+      "title": "Linux Command Line Basics - freeCodeCamp",
+      "url": "https://www.freecodecamp.org/news/linux-command-line-basics/",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Linux Performance Tuning and Debugging",
+      "url": "https://training.linuxfoundation.org/",
+      "level": "Advanced"
+    }
+  ],
+  "CI/CD": [
+    {
+      "title": "CI/CD - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=CI/CD",
+      "level": "Basic"
+    },
+    {
+      "title": "CI/CD - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=CI/CD",
+      "level": "Intermediate"
+    },
+    {
+      "title": "CI/CD - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=CI/CD",
+      "level": "Advanced"
+    }
+  ],
+  "Jenkins": [
+    {
+      "title": "Jenkins - Getting Started",
+      "url": "https://www.jenkins.io/doc/",
+      "level": "Basic"
+    },
+    {
+      "title": "Jenkins Tutorials - TutorialsPoint",
+      "url": "https://www.tutorialspoint.com/jenkins/index.htm",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Jenkins: Building CI/CD Pipelines (Pluralsight)",
+      "url": "https://www.pluralsight.com/paths/jenkins",
+      "level": "Advanced"
+    }
+  ],
+  "Git": [
+    {
+      "title": "Git - Official Documentation",
+      "url": "https://git-scm.com/doc",
+      "level": "Basic"
+    },
+    {
+      "title": "Pro Git Book",
+      "url": "https://git-scm.com/book/en/v2",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Advanced Git Tutorials (Atlassian)",
+      "url": "https://www.atlassian.com/git/tutorials",
+      "level": "Advanced"
+    }
+  ],
+  "TypeScript": [
+    {
+      "title": "TypeScript - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=TypeScript",
+      "level": "Basic"
+    },
+    {
+      "title": "TypeScript - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=TypeScript",
+      "level": "Intermediate"
+    },
+    {
+      "title": "TypeScript - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=TypeScript",
+      "level": "Advanced"
+    }
+  ],
+  "Node.js": [
+    {
+      "title": "Node.js - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Node.js",
+      "level": "Basic"
+    },
+    {
+      "title": "Node.js - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Node.js",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Node.js - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Node.js",
+      "level": "Advanced"
+    }
+  ],
+  "HTML": [
+    {
+      "title": "HTML - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=HTML",
+      "level": "Basic"
+    },
+    {
+      "title": "HTML - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=HTML",
+      "level": "Intermediate"
+    },
+    {
+      "title": "HTML - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=HTML",
+      "level": "Advanced"
+    }
+  ],
+  "CSS": [
+    {
+      "title": "CSS - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=CSS",
+      "level": "Basic"
+    },
+    {
+      "title": "CSS - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=CSS",
+      "level": "Intermediate"
+    },
+    {
+      "title": "CSS - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=CSS",
+      "level": "Advanced"
+    }
+  ],
+  "Responsive Design": [
+    {
+      "title": "Responsive Design - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Responsive+Design",
+      "level": "Basic"
+    },
+    {
+      "title": "Responsive Design - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Responsive+Design",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Responsive Design - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Responsive+Design",
+      "level": "Advanced"
+    }
+  ],
+  "Pandas": [
+    {
+      "title": "Pandas - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Pandas",
+      "level": "Basic"
+    },
+    {
+      "title": "Pandas - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Pandas",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Pandas - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Pandas",
+      "level": "Advanced"
+    }
+  ],
+  "NumPy": [
+    {
+      "title": "NumPy - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=NumPy",
+      "level": "Basic"
+    },
+    {
+      "title": "NumPy - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=NumPy",
+      "level": "Intermediate"
+    },
+    {
+      "title": "NumPy - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=NumPy",
+      "level": "Advanced"
+    }
+  ],
+  "TensorFlow": [
+    {
+      "title": "TensorFlow - Get Started",
+      "url": "https://www.tensorflow.org/tutorials",
+      "level": "Basic"
+    },
+    {
+      "title": "Deep Learning with TensorFlow (Coursera)",
+      "url": "https://www.coursera.org/specializations/tensorflow-in-practice",
+      "level": "Intermediate"
+    },
+    {
+      "title": "TensorFlow Model Optimization and Advanced Techniques",
+      "url": "https://www.tensorflow.org/guide",
+      "level": "Advanced"
+    }
+  ],
+  "PyTorch": [
+    {
+      "title": "PyTorch - Official Tutorials",
+      "url": "https://pytorch.org/tutorials/",
+      "level": "Basic"
+    },
+    {
+      "title": "Deep Learning with PyTorch (Udacity/Coursera)",
+      "url": "https://www.udacity.com/course/deep-learning-pytorch--ud188",
+      "level": "Intermediate"
+    },
+    {
+      "title": "PyTorch Production & Advanced Topics",
+      "url": "https://pytorch.org/docs/stable/notes/production.html",
+      "level": "Advanced"
+    }
+  ],
+  "Deep Learning": [
+    {
+      "title": "Deep Learning - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Deep+Learning",
+      "level": "Basic"
+    },
+    {
+      "title": "Deep Learning - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Deep+Learning",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Deep Learning - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Deep+Learning",
+      "level": "Advanced"
+    }
+  ],
+  "Statistics": [
+    {
+      "title": "Statistics - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Statistics",
+      "level": "Basic"
+    },
+    {
+      "title": "Statistics - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Statistics",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Statistics - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Statistics",
+      "level": "Advanced"
+    }
+  ],
+  "Data Visualization": [
+    {
+      "title": "Data Visualization - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Data+Visualization",
+      "level": "Basic"
+    },
+    {
+      "title": "Data Visualization - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Data+Visualization",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Data Visualization - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Data+Visualization",
+      "level": "Advanced"
+    }
+  ],
+  "R": [
+    {
+      "title": "R - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=R",
+      "level": "Basic"
+    },
+    {
+      "title": "R - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=R",
+      "level": "Intermediate"
+    },
+    {
+      "title": "R - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=R",
+      "level": "Advanced"
+    }
+  ],
+  "Next.js": [
+    {
+      "title": "Next.js - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Next.js",
+      "level": "Basic"
+    },
+    {
+      "title": "Next.js - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Next.js",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Next.js - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Next.js",
+      "level": "Advanced"
+    }
+  ],
+  "Figma": [
+    {
+      "title": "Figma - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Figma",
+      "level": "Basic"
+    },
+    {
+      "title": "Figma - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Figma",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Figma - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Figma",
+      "level": "Advanced"
+    }
+  ],
+  "MongoDB": [
+    {
+      "title": "MongoDB - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=MongoDB",
+      "level": "Basic"
+    },
+    {
+      "title": "MongoDB - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=MongoDB",
+      "level": "Intermediate"
+    },
+    {
+      "title": "MongoDB - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=MongoDB",
+      "level": "Advanced"
+    }
+  ],
+  "Microservices": [
+    {
+      "title": "Microservices - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Microservices",
+      "level": "Basic"
+    },
+    {
+      "title": "Microservices - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Microservices",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Microservices - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Microservices",
+      "level": "Advanced"
+    }
+  ],
+  "Data Preprocessing": [
+    {
+      "title": "Data Preprocessing - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Data+Preprocessing",
+      "level": "Basic"
+    },
+    {
+      "title": "Data Preprocessing - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Data+Preprocessing",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Data Preprocessing - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Data+Preprocessing",
+      "level": "Advanced"
+    }
+  ],
+  "MLOps": [
+    {
+      "title": "MLOps - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=MLOps",
+      "level": "Basic"
+    },
+    {
+      "title": "MLOps - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=MLOps",
+      "level": "Intermediate"
+    },
+    {
+      "title": "MLOps - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=MLOps",
+      "level": "Advanced"
+    }
+  ],
+  "SageMaker": [
+    {
+      "title": "SageMaker - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=SageMaker",
+      "level": "Basic"
+    },
+    {
+      "title": "SageMaker - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=SageMaker",
+      "level": "Intermediate"
+    },
+    {
+      "title": "SageMaker - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=SageMaker",
+      "level": "Advanced"
+    }
+  ],
+  "Kotlin": [
+    {
+      "title": "Kotlin - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Kotlin",
+      "level": "Basic"
+    },
+    {
+      "title": "Kotlin - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Kotlin",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Kotlin - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Kotlin",
+      "level": "Advanced"
+    }
+  ],
+  "Swift": [
+    {
+      "title": "Swift - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Swift",
+      "level": "Basic"
+    },
+    {
+      "title": "Swift - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Swift",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Swift - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Swift",
+      "level": "Advanced"
+    }
+  ],
+  "Flutter": [
+    {
+      "title": "Flutter - Get Started",
+      "url": "https://flutter.dev/docs/get-started",
+      "level": "Basic"
+    },
+    {
+      "title": "Flutter & Dart - The Complete Guide (Udemy)",
+      "url": "https://www.udemy.com/course/flutter-dart-the-complete-guide/",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Flutter Advanced - Performance & Architecture",
+      "url": "https://flutter.dev/docs/perf",
+      "level": "Advanced"
+    }
+  ],
+  "Java": [
+    {
+      "title": "Java - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Java",
+      "level": "Basic"
+    },
+    {
+      "title": "Java - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Java",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Java - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Java",
+      "level": "Advanced"
+    }
+  ],
+  "Firebase": [
+    {
+      "title": "Firebase - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Firebase",
+      "level": "Basic"
+    },
+    {
+      "title": "Firebase - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Firebase",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Firebase - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Firebase",
+      "level": "Advanced"
+    }
+  ],
+  "React Native": [
+    {
+      "title": "React Native - Getting Started",
+      "url": "https://reactnative.dev/docs/getting-started",
+      "level": "Basic"
+    },
+    {
+      "title": "React Native Tutorial - freeCodeCamp",
+      "url": "https://www.freecodecamp.org/news/react-native-beginners-guide/",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Advanced React Native Patterns",
+      "url": "https://reactnative.dev/docs/performance",
+      "level": "Advanced"
+    }
+  ],
+  "NLP": [
+    {
+      "title": "NLP - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=NLP",
+      "level": "Basic"
+    },
+    {
+      "title": "NLP - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=NLP",
+      "level": "Intermediate"
+    },
+    {
+      "title": "NLP - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=NLP",
+      "level": "Advanced"
+    }
+  ],
+  "Computer Vision": [
+    {
+      "title": "Computer Vision - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Computer+Vision",
+      "level": "Basic"
+    },
+    {
+      "title": "Computer Vision - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Computer+Vision",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Computer Vision - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Computer+Vision",
+      "level": "Advanced"
+    }
+  ],
+  "Power BI": [
+    {
+      "title": "Power BI - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Power+BI",
+      "level": "Basic"
+    },
+    {
+      "title": "Power BI - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Power+BI",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Power BI - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Power+BI",
+      "level": "Advanced"
+    }
+  ],
+  "Tableau": [
+    {
+      "title": "Tableau - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Tableau",
+      "level": "Basic"
+    },
+    {
+      "title": "Tableau - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Tableau",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Tableau - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Tableau",
+      "level": "Advanced"
+    }
+  ],
+  "Excel": [
+    {
+      "title": "Excel - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Excel",
+      "level": "Basic"
+    },
+    {
+      "title": "Excel - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Excel",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Excel - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Excel",
+      "level": "Advanced"
+    }
+  ],
+  "C++": [
+    {
+      "title": "C++ Language Tutorial - cplusplus.com",
+      "url": "http://www.cplusplus.com/doc/tutorial/",
+      "level": "Basic"
+    },
+    {
+      "title": "C++ For Programmers (Coursera)",
+      "url": "https://www.coursera.org/specializations/cplusplus",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Effective Modern C++ (Book)",
+      "url": "https://www.oreilly.com/library/view/effective-modern-c/9781491908419/",
+      "level": "Advanced"
+    }
+  ],
+  "Unity": [
+    {
+      "title": "Unity Learn - Beginner Scripting",
+      "url": "https://learn.unity.com/",
+      "level": "Basic"
+    },
+    {
+      "title": "Create with Unity - Coursera",
+      "url": "https://www.coursera.org/specializations/programming-unity-game-development",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Advanced Unity Techniques (Unity Documentation)",
+      "url": "https://docs.unity3d.com/Manual/index.html",
+      "level": "Advanced"
+    }
+  ],
+  "Game Physics": [
+    {
+      "title": "Game Physics - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Game+Physics",
+      "level": "Basic"
+    },
+    {
+      "title": "Game Physics - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Game+Physics",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Game Physics - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Game+Physics",
+      "level": "Advanced"
+    }
+  ],
+  "3D Math": [
+    {
+      "title": "3D Math - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=3D+Math",
+      "level": "Basic"
+    },
+    {
+      "title": "3D Math - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=3D+Math",
+      "level": "Intermediate"
+    },
+    {
+      "title": "3D Math - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=3D+Math",
+      "level": "Advanced"
+    }
+  ],
+  "Unreal Engine": [
+    {
+      "title": "Unreal Engine - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Unreal+Engine",
+      "level": "Basic"
+    },
+    {
+      "title": "Unreal Engine - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Unreal+Engine",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Unreal Engine - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Unreal+Engine",
+      "level": "Advanced"
+    }
+  ],
+  "C#": [
+    {
+      "title": "C# - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=C#",
+      "level": "Basic"
+    },
+    {
+      "title": "C# - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=C#",
+      "level": "Intermediate"
+    },
+    {
+      "title": "C# - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=C#",
+      "level": "Advanced"
+    }
+  ],
+  "Blender": [
+    {
+      "title": "Blender - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Blender",
+      "level": "Basic"
+    },
+    {
+      "title": "Blender - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Blender",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Blender - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Blender",
+      "level": "Advanced"
+    }
+  ],
+  "Solidity": [
+    {
+      "title": "Solidity - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Solidity",
+      "level": "Basic"
+    },
+    {
+      "title": "Solidity - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Solidity",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Solidity - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Solidity",
+      "level": "Advanced"
+    }
+  ],
+  "Ethereum": [
+    {
+      "title": "Ethereum - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Ethereum",
+      "level": "Basic"
+    },
+    {
+      "title": "Ethereum - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Ethereum",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Ethereum - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Ethereum",
+      "level": "Advanced"
+    }
+  ],
+  "Smart Contracts": [
+    {
+      "title": "Smart Contracts - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Smart+Contracts",
+      "level": "Basic"
+    },
+    {
+      "title": "Smart Contracts - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Smart+Contracts",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Smart Contracts - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Smart+Contracts",
+      "level": "Advanced"
+    }
+  ],
+  "Web3.js": [
+    {
+      "title": "Web3.js - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Web3.js",
+      "level": "Basic"
+    },
+    {
+      "title": "Web3.js - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Web3.js",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Web3.js - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Web3.js",
+      "level": "Advanced"
+    }
+  ],
+  "Rust": [
+    {
+      "title": "Rust - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Rust",
+      "level": "Basic"
+    },
+    {
+      "title": "Rust - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Rust",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Rust - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Rust",
+      "level": "Advanced"
+    }
+  ],
+  "Cryptography": [
+    {
+      "title": "Cryptography - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Cryptography",
+      "level": "Basic"
+    },
+    {
+      "title": "Cryptography - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Cryptography",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Cryptography - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Cryptography",
+      "level": "Advanced"
+    }
+  ],
+  "IAM": [
+    {
+      "title": "IAM - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=IAM",
+      "level": "Basic"
+    },
+    {
+      "title": "IAM - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=IAM",
+      "level": "Intermediate"
+    },
+    {
+      "title": "IAM - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=IAM",
+      "level": "Advanced"
+    }
+  ],
+  "Network Security": [
+    {
+      "title": "Network Security - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Network+Security",
+      "level": "Basic"
+    },
+    {
+      "title": "Network Security - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Network+Security",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Network Security - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Network+Security",
+      "level": "Advanced"
+    }
+  ],
+  "Penetration Testing": [
+    {
+      "title": "Penetration Testing - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Penetration+Testing",
+      "level": "Basic"
+    },
+    {
+      "title": "Penetration Testing - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Penetration+Testing",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Penetration Testing - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Penetration+Testing",
+      "level": "Advanced"
+    }
+  ],
+  "Firewalls": [
+    {
+      "title": "Firewalls - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Firewalls",
+      "level": "Basic"
+    },
+    {
+      "title": "Firewalls - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Firewalls",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Firewalls - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Firewalls",
+      "level": "Advanced"
+    }
+  ],
+  "Incident Response": [
+    {
+      "title": "Incident Response - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Incident+Response",
+      "level": "Basic"
+    },
+    {
+      "title": "Incident Response - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Incident+Response",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Incident Response - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Incident+Response",
+      "level": "Advanced"
+    }
+  ],
+  "Database Design": [
+    {
+      "title": "Database Design - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Database+Design",
+      "level": "Basic"
+    },
+    {
+      "title": "Database Design - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Database+Design",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Database Design - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Database+Design",
+      "level": "Advanced"
+    }
+  ],
+  "Performance Tuning": [
+    {
+      "title": "Performance Tuning - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Performance+Tuning",
+      "level": "Basic"
+    },
+    {
+      "title": "Performance Tuning - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Performance+Tuning",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Performance Tuning - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Performance+Tuning",
+      "level": "Advanced"
+    }
+  ],
+  "Backup and Recovery": [
+    {
+      "title": "Backup and Recovery - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Backup+and+Recovery",
+      "level": "Basic"
+    },
+    {
+      "title": "Backup and Recovery - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Backup+and+Recovery",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Backup and Recovery - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Backup+and+Recovery",
+      "level": "Advanced"
+    }
+  ],
+  "PostgreSQL": [
+    {
+      "title": "PostgreSQL - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=PostgreSQL",
+      "level": "Basic"
+    },
+    {
+      "title": "PostgreSQL - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=PostgreSQL",
+      "level": "Intermediate"
+    },
+    {
+      "title": "PostgreSQL - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=PostgreSQL",
+      "level": "Advanced"
+    }
+  ],
+  "ETL Pipelines": [
+    {
+      "title": "ETL Pipelines - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=ETL+Pipelines",
+      "level": "Basic"
+    },
+    {
+      "title": "ETL Pipelines - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=ETL+Pipelines",
+      "level": "Intermediate"
+    },
+    {
+      "title": "ETL Pipelines - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=ETL+Pipelines",
+      "level": "Advanced"
+    }
+  ],
+  "Hadoop": [
+    {
+      "title": "Hadoop - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Hadoop",
+      "level": "Basic"
+    },
+    {
+      "title": "Hadoop - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Hadoop",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Hadoop - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Hadoop",
+      "level": "Advanced"
+    }
+  ],
+  "Spark": [
+    {
+      "title": "Spark - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Spark",
+      "level": "Basic"
+    },
+    {
+      "title": "Spark - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Spark",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Spark - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Spark",
+      "level": "Advanced"
+    }
+  ],
+  "AWS Glue": [
+    {
+      "title": "AWS Glue - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=AWS+Glue",
+      "level": "Basic"
+    },
+    {
+      "title": "AWS Glue - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=AWS+Glue",
+      "level": "Intermediate"
+    },
+    {
+      "title": "AWS Glue - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=AWS+Glue",
+      "level": "Advanced"
+    }
+  ],
+  "Airflow": [
+    {
+      "title": "Airflow - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Airflow",
+      "level": "Basic"
+    },
+    {
+      "title": "Airflow - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Airflow",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Airflow - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Airflow",
+      "level": "Advanced"
+    }
+  ],
+  "Scala": [
+    {
+      "title": "Scala - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Scala",
+      "level": "Basic"
+    },
+    {
+      "title": "Scala - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Scala",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Scala - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Scala",
+      "level": "Advanced"
+    }
+  ],
+  "C": [
+    {
+      "title": "C - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=C",
+      "level": "Basic"
+    },
+    {
+      "title": "C - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=C",
+      "level": "Intermediate"
+    },
+    {
+      "title": "C - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=C",
+      "level": "Advanced"
+    }
+  ],
+  "Embedded Linux": [
+    {
+      "title": "Embedded Linux - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Embedded+Linux",
+      "level": "Basic"
+    },
+    {
+      "title": "Embedded Linux - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Embedded+Linux",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Embedded Linux - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Embedded+Linux",
+      "level": "Advanced"
+    }
+  ],
+  "Microcontrollers": [
+    {
+      "title": "Microcontrollers - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Microcontrollers",
+      "level": "Basic"
+    },
+    {
+      "title": "Microcontrollers - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Microcontrollers",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Microcontrollers - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Microcontrollers",
+      "level": "Advanced"
+    }
+  ],
+  "RTOS": [
+    {
+      "title": "RTOS - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=RTOS",
+      "level": "Basic"
+    },
+    {
+      "title": "RTOS - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=RTOS",
+      "level": "Intermediate"
+    },
+    {
+      "title": "RTOS - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=RTOS",
+      "level": "Advanced"
+    }
+  ],
+  "PCB Design": [
+    {
+      "title": "PCB Design - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=PCB+Design",
+      "level": "Basic"
+    },
+    {
+      "title": "PCB Design - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=PCB+Design",
+      "level": "Intermediate"
+    },
+    {
+      "title": "PCB Design - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=PCB+Design",
+      "level": "Advanced"
+    }
+  ],
+  "TCP/IP": [
+    {
+      "title": "TCP/IP - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=TCP/IP",
+      "level": "Basic"
+    },
+    {
+      "title": "TCP/IP - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=TCP/IP",
+      "level": "Intermediate"
+    },
+    {
+      "title": "TCP/IP - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=TCP/IP",
+      "level": "Advanced"
+    }
+  ],
+  "Routing and Switching": [
+    {
+      "title": "Routing and Switching - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Routing+and+Switching",
+      "level": "Basic"
+    },
+    {
+      "title": "Routing and Switching - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Routing+and+Switching",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Routing and Switching - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Routing+and+Switching",
+      "level": "Advanced"
+    }
+  ],
+  "Cisco": [
+    {
+      "title": "Cisco - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Cisco",
+      "level": "Basic"
+    },
+    {
+      "title": "Cisco - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Cisco",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Cisco - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Cisco",
+      "level": "Advanced"
+    }
+  ],
+  "Network Automation": [
+    {
+      "title": "Network Automation - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Network+Automation",
+      "level": "Basic"
+    },
+    {
+      "title": "Network Automation - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Network+Automation",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Network Automation - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Network+Automation",
+      "level": "Advanced"
+    }
+  ],
+  "OpenXR": [
+    {
+      "title": "OpenXR - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=OpenXR",
+      "level": "Basic"
+    },
+    {
+      "title": "OpenXR - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=OpenXR",
+      "level": "Intermediate"
+    },
+    {
+      "title": "OpenXR - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=OpenXR",
+      "level": "Advanced"
+    }
+  ],
+  "3D Modeling": [
+    {
+      "title": "3D Modeling - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=3D+Modeling",
+      "level": "Basic"
+    },
+    {
+      "title": "3D Modeling - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=3D+Modeling",
+      "level": "Intermediate"
+    },
+    {
+      "title": "3D Modeling - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=3D+Modeling",
+      "level": "Advanced"
+    }
+  ],
+  "Selenium": [
+    {
+      "title": "Selenium - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Selenium",
+      "level": "Basic"
+    },
+    {
+      "title": "Selenium - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Selenium",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Selenium - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Selenium",
+      "level": "Advanced"
+    }
+  ],
+  "Postman": [
+    {
+      "title": "Postman - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Postman",
+      "level": "Basic"
+    },
+    {
+      "title": "Postman - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Postman",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Postman - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Postman",
+      "level": "Advanced"
+    }
+  ],
+  "API Testing": [
+    {
+      "title": "API Testing - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=API+Testing",
+      "level": "Basic"
+    },
+    {
+      "title": "API Testing - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=API+Testing",
+      "level": "Intermediate"
+    },
+    {
+      "title": "API Testing - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=API+Testing",
+      "level": "Advanced"
+    }
+  ],
+  "Project Management": [
+    {
+      "title": "Project Management - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Project+Management",
+      "level": "Basic"
+    },
+    {
+      "title": "Project Management - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Project+Management",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Project Management - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Project+Management",
+      "level": "Advanced"
+    }
+  ],
+  "Business Analysis": [
+    {
+      "title": "Business Analysis - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Business+Analysis",
+      "level": "Basic"
+    },
+    {
+      "title": "Business Analysis - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Business+Analysis",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Business Analysis - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Business+Analysis",
+      "level": "Advanced"
+    }
+  ],
+  "System Design": [
+    {
+      "title": "System Design - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=System+Design",
+      "level": "Basic"
+    },
+    {
+      "title": "System Design - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=System+Design",
+      "level": "Intermediate"
+    },
+    {
+      "title": "System Design - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=System+Design",
+      "level": "Advanced"
+    }
+  ],
+  "Documentation": [
+    {
+      "title": "Documentation - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Documentation",
+      "level": "Basic"
+    },
+    {
+      "title": "Documentation - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Documentation",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Documentation - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Documentation",
+      "level": "Advanced"
+    }
+  ],
+  "UML": [
+    {
+      "title": "UML - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=UML",
+      "level": "Basic"
+    },
+    {
+      "title": "UML - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=UML",
+      "level": "Intermediate"
+    },
+    {
+      "title": "UML - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=UML",
+      "level": "Advanced"
+    }
+  ],
+  "Agile": [
+    {
+      "title": "Agile - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Agile",
+      "level": "Basic"
+    },
+    {
+      "title": "Agile - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Agile",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Agile - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Agile",
+      "level": "Advanced"
+    }
+  ],
+  "JIRA": [
+    {
+      "title": "JIRA - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=JIRA",
+      "level": "Basic"
+    },
+    {
+      "title": "JIRA - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=JIRA",
+      "level": "Intermediate"
+    },
+    {
+      "title": "JIRA - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=JIRA",
+      "level": "Advanced"
+    }
+  ],
+  "Scrum": [
+    {
+      "title": "Scrum - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Scrum",
+      "level": "Basic"
+    },
+    {
+      "title": "Scrum - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Scrum",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Scrum - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Scrum",
+      "level": "Advanced"
+    }
+  ],
+  "PowerShell": [
+    {
+      "title": "PowerShell - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=PowerShell",
+      "level": "Basic"
+    },
+    {
+      "title": "PowerShell - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=PowerShell",
+      "level": "Intermediate"
+    },
+    {
+      "title": "PowerShell - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=PowerShell",
+      "level": "Advanced"
+    }
+  ],
+  "Security": [
+    {
+      "title": "Security - Official Documentation / Intro",
+      "url": "https://www.google.com/search?q=Security",
+      "level": "Basic"
+    },
+    {
+      "title": "Security - Practical Tutorial",
+      "url": "https://www.freecodecamp.org/search?q=Security",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Security - Advanced Course or Book",
+      "url": "https://www.coursera.org/search?query=Security",
+      "level": "Advanced"
+    }
+  ]
+}

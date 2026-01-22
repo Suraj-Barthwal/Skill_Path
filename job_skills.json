@@ -1,0 +1,316 @@
+{
+  "Full Stack Developer": {
+    "required_skills": [
+      {"skill": "JavaScript", "level": "Advanced"},
+      {"skill": "Python", "level": "Intermediate"},
+      {"skill": "React", "level": "Intermediate"},
+      {"skill": "SQL", "level": "Intermediate"},
+      {"skill": "Node.js", "level": "Intermediate"},
+      {"skill": "HTML", "level": "Advanced"},
+      {"skill": "CSS", "level": "Advanced"}
+    ],
+    "preferred_skills": [
+      {"skill": "Docker", "level": "Intermediate"},
+      {"skill": "TypeScript", "level": "Intermediate"},
+      {"skill": "AWS", "level": "Basic"},
+      {"skill": "CI/CD", "level": "Basic"}
+    ]
+  },
+  "Data Scientist": {
+    "required_skills": [
+      {"skill": "Python", "level": "Advanced"},
+      {"skill": "Machine Learning", "level": "Advanced"},
+      {"skill": "SQL", "level": "Intermediate"},
+      {"skill": "Statistics", "level": "Advanced"},
+      {"skill": "Pandas", "level": "Advanced"},
+      {"skill": "NumPy", "level": "Advanced"}
+    ],
+    "preferred_skills": [
+      {"skill": "Deep Learning", "level": "Intermediate"},
+      {"skill": "TensorFlow", "level": "Intermediate"},
+      {"skill": "R", "level": "Basic"},
+      {"skill": "Data Visualization", "level": "Intermediate"}
+    ]
+  },
+  "Frontend Developer": {
+    "required_skills": [
+      {"skill": "JavaScript", "level": "Advanced"},
+      {"skill": "React", "level": "Advanced"},
+      {"skill": "CSS", "level": "Advanced"},
+      {"skill": "HTML", "level": "Advanced"},
+      {"skill": "Responsive Design", "level": "Intermediate"},
+      {"skill": "Version Control (Git)", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "TypeScript", "level": "Intermediate"},
+      {"skill": "Next.js", "level": "Intermediate"},
+      {"skill": "Figma", "level": "Basic"}
+    ]
+  },
+  "Backend Developer": {
+    "required_skills": [
+      {"skill": "Python", "level": "Advanced"},
+      {"skill": "SQL", "level": "Advanced"},
+      {"skill": "API Design", "level": "Advanced"},
+      {"skill": "Node.js", "level": "Intermediate"},
+      {"skill": "Database Management", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Docker", "level": "Intermediate"},
+      {"skill": "MongoDB", "level": "Intermediate"},
+      {"skill": "Microservices", "level": "Intermediate"}
+    ]
+  },
+  "DevOps Engineer": {
+    "required_skills": [
+      {"skill": "Docker", "level": "Advanced"},
+      {"skill": "Kubernetes", "level": "Intermediate"},
+      {"skill": "Python", "level": "Intermediate"},
+      {"skill": "Linux", "level": "Advanced"},
+      {"skill": "CI/CD", "level": "Advanced"}
+    ],
+    "preferred_skills": [
+      {"skill": "Terraform", "level": "Intermediate"},
+      {"skill": "AWS", "level": "Intermediate"},
+      {"skill": "Jenkins", "level": "Intermediate"}
+    ]
+  },
+  "Machine Learning Engineer": {
+    "required_skills": [
+      {"skill": "Python", "level": "Advanced"},
+      {"skill": "Machine Learning", "level": "Advanced"},
+      {"skill": "TensorFlow", "level": "Intermediate"},
+      {"skill": "SQL", "level": "Intermediate"},
+      {"skill": "Data Preprocessing", "level": "Advanced"}
+    ],
+    "preferred_skills": [
+      {"skill": "PyTorch", "level": "Intermediate"},
+      {"skill": "MLOps", "level": "Basic"},
+      {"skill": "AWS SageMaker", "level": "Basic"}
+    ]
+  },
+  "Cloud Engineer": {
+    "required_skills": [
+      {"skill": "AWS", "level": "Advanced"},
+      {"skill": "Azure", "level": "Intermediate"},
+      {"skill": "Linux", "level": "Intermediate"},
+      {"skill": "Networking", "level": "Intermediate"},
+      {"skill": "Docker", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Kubernetes", "level": "Intermediate"},
+      {"skill": "Terraform", "level": "Intermediate"},
+      {"skill": "CI/CD", "level": "Intermediate"}
+    ]
+  },
+  "Cybersecurity Analyst": {
+    "required_skills": [
+      {"skill": "Network Security", "level": "Advanced"},
+      {"skill": "Penetration Testing", "level": "Intermediate"},
+      {"skill": "Linux", "level": "Intermediate"},
+      {"skill": "Firewalls", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Python", "level": "Basic"},
+      {"skill": "Incident Response", "level": "Intermediate"},
+      {"skill": "Cloud Security", "level": "Basic"}
+    ]
+  },
+  "Mobile App Developer": {
+    "required_skills": [
+      {"skill": "Flutter", "level": "Intermediate"},
+      {"skill": "Kotlin", "level": "Intermediate"},
+      {"skill": "Swift", "level": "Intermediate"},
+      {"skill": "Java", "level": "Intermediate"},
+      {"skill": "UI/UX Design", "level": "Basic"}
+    ],
+    "preferred_skills": [
+      {"skill": "Firebase", "level": "Basic"},
+      {"skill": "React Native", "level": "Intermediate"},
+      {"skill": "API Integration", "level": "Intermediate"}
+    ]
+  },
+  "AI Engineer": {
+    "required_skills": [
+      {"skill": "Python", "level": "Advanced"},
+      {"skill": "Deep Learning", "level": "Advanced"},
+      {"skill": "TensorFlow", "level": "Advanced"},
+      {"skill": "Neural Networks", "level": "Advanced"},
+      {"skill": "Data Processing", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "PyTorch", "level": "Advanced"},
+      {"skill": "Natural Language Processing", "level": "Intermediate"},
+      {"skill": "Computer Vision", "level": "Intermediate"}
+    ]
+  },
+  "Data Analyst": {
+    "required_skills": [
+      {"skill": "SQL", "level": "Advanced"},
+      {"skill": "Excel", "level": "Advanced"},
+      {"skill": "Python", "level": "Intermediate"},
+      {"skill": "Data Visualization", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Power BI", "level": "Intermediate"},
+      {"skill": "Tableau", "level": "Intermediate"},
+      {"skill": "Statistics", "level": "Intermediate"}
+    ]
+  },
+  "Game Developer": {
+    "required_skills": [
+      {"skill": "C++", "level": "Advanced"},
+      {"skill": "Unity", "level": "Intermediate"},
+      {"skill": "3D Math", "level": "Intermediate"},
+      {"skill": "Game Physics", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Unreal Engine", "level": "Intermediate"},
+      {"skill": "C#", "level": "Intermediate"},
+      {"skill": "Blender", "level": "Basic"}
+    ]
+  },
+  "UI/UX Designer": {
+    "required_skills": [
+      {"skill": "Figma", "level": "Advanced"},
+      {"skill": "Adobe XD", "level": "Intermediate"},
+      {"skill": "User Research", "level": "Intermediate"},
+      {"skill": "Wireframing", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "HTML", "level": "Basic"},
+      {"skill": "CSS", "level": "Basic"},
+      {"skill": "Prototyping", "level": "Intermediate"}
+    ]
+  },
+  "Blockchain Developer": {
+    "required_skills": [
+      {"skill": "Solidity", "level": "Advanced"},
+      {"skill": "Ethereum", "level": "Intermediate"},
+      {"skill": "Smart Contracts", "level": "Advanced"},
+      {"skill": "JavaScript", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Web3.js", "level": "Intermediate"},
+      {"skill": "Rust", "level": "Basic"},
+      {"skill": "Cryptography", "level": "Intermediate"}
+    ]
+  },
+  "Cloud Security Engineer": {
+    "required_skills": [
+      {"skill": "AWS Security", "level": "Advanced"},
+      {"skill": "Network Security", "level": "Advanced"},
+      {"skill": "IAM (Identity and Access Management)", "level": "Intermediate"},
+      {"skill": "Python", "level": "Basic"}
+    ],
+    "preferred_skills": [
+      {"skill": "Azure Security", "level": "Intermediate"},
+      {"skill": "Terraform", "level": "Intermediate"},
+      {"skill": "Incident Response", "level": "Intermediate"}
+    ]
+  },
+  "Database Administrator": {
+    "required_skills": [
+      {"skill": "SQL", "level": "Advanced"},
+      {"skill": "Database Design", "level": "Advanced"},
+      {"skill": "Performance Tuning", "level": "Intermediate"},
+      {"skill": "Backup and Recovery", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "MongoDB", "level": "Intermediate"},
+      {"skill": "PostgreSQL", "level": "Intermediate"},
+      {"skill": "Data Security", "level": "Basic"}
+    ]
+  },
+  "Systems Analyst": {
+    "required_skills": [
+      {"skill": "Business Analysis", "level": "Advanced"},
+      {"skill": "System Design", "level": "Intermediate"},
+      {"skill": "SQL", "level": "Intermediate"},
+      {"skill": "Documentation", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Python", "level": "Basic"},
+      {"skill": "UML", "level": "Basic"},
+      {"skill": "Project Management", "level": "Intermediate"}
+    ]
+  },
+  "Data Engineer": {
+    "required_skills": [
+      {"skill": "Python", "level": "Advanced"},
+      {"skill": "SQL", "level": "Advanced"},
+      {"skill": "ETL Pipelines", "level": "Advanced"},
+      {"skill": "Big Data Tools (Hadoop/Spark)", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "AWS Glue", "level": "Intermediate"},
+      {"skill": "Airflow", "level": "Intermediate"},
+      {"skill": "Scala", "level": "Basic"}
+    ]
+  },
+  "Embedded Systems Engineer": {
+    "required_skills": [
+      {"skill": "C", "level": "Advanced"},
+      {"skill": "C++", "level": "Intermediate"},
+      {"skill": "Microcontrollers", "level": "Intermediate"},
+      {"skill": "Embedded Linux", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "RTOS", "level": "Intermediate"},
+      {"skill": "IoT", "level": "Intermediate"},
+      {"skill": "PCB Design", "level": "Basic"}
+    ]
+  },
+  "Network Engineer": {
+    "required_skills": [
+      {"skill": "Networking", "level": "Advanced"},
+      {"skill": "TCP/IP", "level": "Advanced"},
+      {"skill": "Routing and Switching", "level": "Intermediate"},
+      {"skill": "Network Troubleshooting", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Cisco", "level": "Intermediate"},
+      {"skill": "Firewalls", "level": "Intermediate"},
+      {"skill": "Network Automation", "level": "Basic"}
+    ]
+  },
+  "AR/VR Developer": {
+    "required_skills": [
+      {"skill": "Unity", "level": "Advanced"},
+      {"skill": "C#", "level": "Intermediate"},
+      {"skill": "3D Modeling", "level": "Intermediate"},
+      {"skill": "VR/AR SDKs", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Unreal Engine", "level": "Intermediate"},
+      {"skill": "Blender", "level": "Intermediate"},
+      {"skill": "OpenXR", "level": "Basic"}
+    ]
+  },
+  "QA Automation Engineer": {
+    "required_skills": [
+      {"skill": "Selenium", "level": "Advanced"},
+      {"skill": "Python", "level": "Intermediate"},
+      {"skill": "Test Planning", "level": "Intermediate"},
+      {"skill": "Bug Tracking", "level": "Intermediate"}
+    ],
+    "preferred_skills": [
+      {"skill": "Jenkins", "level": "Intermediate"},
+      {"skill": "Postman", "level": "Intermediate"},
+      {"skill": "API Testing", "level": "Intermediate"}
+    ]
+  },
+  "IT Project Manager": {
+    "required_skills": [
+      {"skill": "Project Management", "level": "Advanced"},
+      {"skill": "Agile Methodology", "level": "Advanced"},
+      {"skill": "Risk Management", "level": "Intermediate"},
+      {"skill": "Communication", "level": "Advanced"}
+    ],
+    "preferred_skills": [
+      {"skill": "JIRA", "level": "Intermediate"},
+      {"skill": "Scrum Master Certification", "level": "Intermediate"},
+      {"skill": "Budgeting", "level": "Basic"}
+    ]
+  }
+}
